@@ -1,5 +1,6 @@
-### Créez une application “trombinoscope” selon le wireframe ci-dessous
+# Créez une application “trombinoscope” selon le wireframe ci-dessous
 
+```
 +-------------------------------------------------------------------+
 |                               HEADER                              |
 +-------------------------------------------------------------------+
@@ -20,8 +21,10 @@
 +-------------------------------------------------------------------+
 |                               FOOTER                              |
 +-------------------------------------------------------------------+
+```
 
-## Utilisez toutes les connaissances acquises jusqu’à présent.
-## Laissez s’exprimer votre créativité !
+- Utilisez toutes les connaissances acquises jusqu’à présent.
+- Laissez s’exprimer votre créativité !
 
-## La liste des éleves est dans /src/assets/listEleves.js
+- La liste des éleves est dans /src/assets/listEleves.js
+- Les photos des éleves sont dans /public/
